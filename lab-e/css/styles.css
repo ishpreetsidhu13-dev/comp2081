@@ -1,0 +1,31 @@
+body {
+    background-color: #141321;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+svg {
+    width: 400px;
+    cursor: pointer;
+}
+
+.background {
+    fill: #302a45;
+}
+
+.bar {
+    fill: #a78bfa;
+    width: 0%;
+    transition: width 1s;
+}
+
+text {
+    fill: white;
+    font-size: 24px;
+    text-anchor: middle;
+}
+
+svg:active .bar {
+    width: 0%;
+}
